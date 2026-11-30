@@ -1,6 +1,6 @@
 # 🌊 MAR Lab
 
-Welcome to the official GitHub organization of **MAR Lab** (Marine Autonomy, Simulation & Intelligent Control Research Group).
+Welcome to the official GitHub organization of **MAR Lab** (Marine AI & Robotics Lab).
 
 - 🌐 **Lab Homepage**: [https://mar-lab-zheng.github.io](https://mar-lab-zheng.github.io)
 - 📧 **Contact**: hrzhengocean@gmail.com
